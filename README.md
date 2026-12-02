@@ -6,7 +6,7 @@ The application supports bidirectional translation between **text**, **speech**,
 
 ---
 
-## 🌟 Features
+## Features
 
 * **Text-to-Text Translation:** Translate text between multiple languages.
 * **Speech-to-Text Translation:** Convert spoken words into text and translate them into the selected language.
@@ -18,7 +18,7 @@ The application supports bidirectional translation between **text**, **speech**,
 
 ---
 
-## 🌍 Supported Languages
+## Supported Languages
 
 | | | |
 | :--- | :--- | :--- |
@@ -32,7 +32,7 @@ The application supports bidirectional translation between **text**, **speech**,
 
 ---
 
-## 🛠️ Technologies Used
+## Technologies Used
 
 ### Frontend
 * React.js
@@ -54,7 +54,7 @@ The application supports bidirectional translation between **text**, **speech**,
 
 ---
 
-## ⚙️ Working of the Project
+## Working of the Project
 
 The application follows a simple translation pipeline:
 
@@ -71,7 +71,7 @@ The application follows a simple translation pipeline:
 
 ---
 
-## 🧠 Algorithms and Techniques Used
+## Algorithms and Techniques Used
 
 | Algorithm / Technique | Application |
 | :--- | :--- |
@@ -85,7 +85,7 @@ The application follows a simple translation pipeline:
 
 ---
 
-## 📂 Project Structure
+## Project Structure
 
 ```text
 SignBridge/
@@ -113,6 +113,9 @@ SignBridge/
 ├── package.json
 ├── vite.config.ts
 └── README.md
+```
+
+## Installation and Setup
 
 # 1. Clone the repository and enter the directory
 git clone [https://github.com/your-username/SignBridge.git](https://github.com/your-username/SignBridge.git)
